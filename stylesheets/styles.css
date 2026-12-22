@@ -578,3 +578,22 @@ form button:hover {
     display: none;
   }
 }
+
+/* Quinzaines */
+.quinzaines:not([hidden]) {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  align-items: center;
+  gap: 32px;
+  margin: 32px 0;
+  padding: 28px 0;
+  border-block: 1px solid #ddd;
+}
+.quinzaines h2 { margin-bottom: 12px; }
+.quinzaines p { margin: 0 0 12px; text-align: left; }
+.quinzaines .reference { font-size: .92em; line-height: 1.4; }
+.quinzaines .rubrique { color: #000080; font-variant: small-caps; letter-spacing: .08em; }
+@media (max-width: 620px) {
+  .quinzaines:not([hidden]) { grid-template-columns: 1fr; gap: 20px; }
+  .quinzaines > a { width: min(180px, 100%); margin: auto; }
+}
